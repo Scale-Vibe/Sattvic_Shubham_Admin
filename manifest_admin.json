@@ -1,0 +1,17 @@
+{
+  "name": "Sattvic Nature Cure Admin",
+  "short_name": "Sattvic Admin",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0B1120",
+  "icons": [
+    {
+      "src": "sattvicadmin.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
